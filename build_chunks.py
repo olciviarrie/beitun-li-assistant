@@ -65,6 +65,11 @@ SOURCES = {
         "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040012",
         "date": "民國115年8月17日修正",
     },
+    "practice_notes": {
+        "title": "實務經驗（專案作者提供）",
+        "url": "https://www.animal.taichung.gov.tw/media/372434/610311553673.pdf",
+        "date": "2026年12月10日（清潔隊電話取自臺中市清潔隊各區隊地址及電話，文件未標日期）",
+    },
     "beitun_workplan_115": {
         "title": "臺中市北屯區公所115年度工作計畫",
         "url": "https://www.beitun.taichung.gov.tw/media/1309904/臺中市北屯區公所115年工作計畫.pdf",
