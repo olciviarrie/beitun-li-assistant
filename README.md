@@ -12,7 +12,8 @@ data/chunks.jsonl     RAG 使用的段落資料，由 chunks_fixed.csv 轉出
 build_chunks.py       從原始文字產生切段初稿（data/chunks_draft.jsonl）
 csv_to_jsonl.py       把校對後的 CSV 轉成 chunks.jsonl
 testset.csv           測試題（荒謬、灰色、合理三類）
-notebooks/            Colab notebook（01_retrieval：檢索）
+notebooks/            Colab notebook（01_retrieval：檢索；02_reply：分類、產生回覆、評估）
+prompts/fewshot.json  回覆範例（荒謬、灰色、合理三類，各附自動模式與草稿模式兩種版本）
 embeddings/           算好的段落向量，notebook 會直接載入
 ```
 
@@ -49,5 +50,7 @@ embeddings/           算好的段落向量，notebook 會直接載入
 
 - 測試題中標示「GPT生成」的題目由 ChatGPT 產生，再由作者篩選與分類。
 - 專案規劃、公開資料搜尋、切段程式（`build_chunks.py`、`csv_to_jsonl.py`）由 Claude 協助撰寫，作者逐段對照原始文件校對切段結果。
-- 檢索 notebook（`notebooks/01_retrieval.ipynb`）由 Claude 協助撰寫，作者在 Colab 執行並檢查檢索結果。
+- 檢索 notebook（`notebooks/01_retrieval.ipynb`）與回覆 notebook（`notebooks/02_reply.ipynb`）由 Claude 協助撰寫，作者在 Colab 執行並檢查結果。
+- `prompts/fewshot.json` 的「原始回覆」由作者撰寫；灰色與合理類的「自動模式回覆」由 Claude 依作者的原始回覆改寫（拿掉小幫手做不到的承諾、補上具體管道），經作者確認。
+- 測試題 Q77–Q79（施壓類）由 Claude 起草，經作者確認。
 - 「實務經驗（專案作者提供）」那段資料（大型家具清運）來自作者本身的經驗。
