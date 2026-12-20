@@ -15,6 +15,8 @@ testset.csv           測試題（荒謬、灰色、合理三類）
 notebooks/            Colab notebook（01_retrieval：檢索；02_reply：分類、產生回覆、評估）
 prompts/fewshot.json  回覆範例（荒謬、灰色、合理三類，各附自動模式與草稿模式兩種版本）
 embeddings/           算好的段落向量，notebook 會直接載入
+results/              測試結果（reply_results_v1.csv：第一版 prompt）
+app/                  Gradio 網頁（部署在 Hugging Face Spaces），pipeline.py 由 build_app_pipeline.py 從 notebook 02 產生
 ```
 
 ## 資料處理流程
@@ -53,4 +55,5 @@ embeddings/           算好的段落向量，notebook 會直接載入
 - 檢索 notebook（`notebooks/01_retrieval.ipynb`）與回覆 notebook（`notebooks/02_reply.ipynb`）由 Claude 協助撰寫，作者在 Colab 執行並檢查結果。
 - `prompts/fewshot.json` 的「原始回覆」由作者撰寫；灰色與合理類的「自動模式回覆」由 Claude 依作者的原始回覆改寫（拿掉小幫手做不到的承諾、補上具體管道），經作者確認。
 - 測試題 Q77–Q79（施壓類）由 Claude 起草，經作者確認。
+- Gradio 網頁（`app/`）由 Claude 協助撰寫。
 - 「實務經驗（專案作者提供）」那段資料（大型家具清運）來自作者本身的經驗。
