@@ -1,7 +1,0 @@
-google-genai
-numpy
-requests
-pydantic
-line-bot-sdk
-uvicorn
-fastapi
